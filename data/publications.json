@@ -4,11 +4,11 @@
     "title": "Normalizing Flows are Capable World Models",
     "authors": "Zijia Li*, Yong-Hyun Park*, Shusheng Yang, Jiatao Gu",
     "year": 2026,
-    "venue": "CoRL 2026 LEAP Workshop",
-    "venueShort": "CoRL 2026 LEAP Workshop",
-    "type": "Workshop",
+    "venue": "arXiv:2611.33872",
+    "venueShort": "arXiv:2611.33872",
+    "type": "Preprint",
     "featured": true,
-    "note": "Workshop version accepted. Full manuscript under review. * Equal contribution.",
+    "note": "Full manuscript under review. * Equal contribution.",
     "tags": [
       "world-models",
       "representation-learning"
@@ -22,7 +22,9 @@
       "generative-modeling",
       "probabilistic-dynamics"
     ],
-    "abstract": "NFWM jointly learns an invertible visual encoder and action-conditioned probabilistic dynamics through exact maximum likelihood. The model supports latent-space planning, policy learning in imagination, and observation generation, using information-preserving representations and distributions over possible futures.",
-    "links": []
+    "abstract": "NFWM learns a visual representation and a predictive model together by maximizing the likelihood of future observations. Its invertible encoder lets an agent plan in latent space and decode alternative futures. Experiments test stochastic prediction, goal-conditioned planning, and policy improvement from imagined trajectories.",
+    "links": [
+      { "label": "arXiv", "url": "https://arxiv.org/abs/2611.33872" }
+    ]
   }
 ]

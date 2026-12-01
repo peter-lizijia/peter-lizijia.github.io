@@ -40,7 +40,7 @@
 <span>Search</span>
 <input autocomplete="off" id="publication-search" placeholder="Title, author, venue, topic" type="search"/>
 </label>
-<div aria-label="Filter publications by topic" class="filter-chips" role="group"><button class="filter-chip is-active" data-filter="all" type="button">All</button><button class="filter-chip" data-filter="workshop" type="button">Workshop</button></div>
+<div aria-label="Filter publications by topic" class="filter-chips" role="group"><button class="filter-chip is-active" data-filter="all" type="button">All</button><button class="filter-chip" data-filter="preprint" type="button">Preprint</button></div>
 </div>
 <!-- PUBLICATIONS_FULL_START -->
 <section class="publication-list-section publication-year-section" data-publication-section aria-labelledby="publications-2026-title">
@@ -48,18 +48,19 @@
 				<h2 id="publications-2026-title">2026</h2>
 			</div>
 			<div class="publication-list">
-				<article class="publication-list-item no-media" data-publication-item data-paper-id="nfwm" data-topic="world-models representation-learning workshop" data-search="normalizing flows are capable world models zijia li*, yong-hyun park*, shusheng yang, jiatao gu corl 2026 leap workshop 2026 workshop world-models representation-learning normalizing-flows planning policy-learning generative-modeling probabilistic-dynamics">
+				<article class="publication-list-item no-media" data-publication-item data-paper-id="nfwm" data-topic="world-models representation-learning preprint" data-search="normalizing flows are capable world models zijia li*, yong-hyun park*, shusheng yang, jiatao gu arxiv:2611.33872 2026 preprint world-models representation-learning normalizing-flows planning policy-learning generative-modeling probabilistic-dynamics">
 
 					<div class="publication-content">
 						<h3>Normalizing Flows are Capable World Models</h3>
 						<p>Zijia Li*, Yong-Hyun Park*, Shusheng Yang, Jiatao Gu</p>
-						<p><em>CoRL 2026 LEAP Workshop</em></p>
-						<p class="publication-note">Workshop version accepted. Full manuscript under review. * Equal contribution.</p>
+						<p><em>arXiv:2611.33872</em></p>
+						<p class="publication-note">Full manuscript under review. * Equal contribution.</p>
 						<div class="publication-links">
+							<a href="https://arxiv.org/abs/2611.33872" target="_blank" rel="noopener">arXiv</a>
 							<button class="publication-toggle" type="button" aria-expanded="false" data-collapsed-label="Summary" data-expanded-label="Hide summary">Summary</button>
 						</div>
 						<div class="publication-details publication-abstract" hidden>
-							<p>NFWM jointly learns an invertible visual encoder and action-conditioned probabilistic dynamics through exact maximum likelihood. The model supports latent-space planning, policy learning in imagination, and observation generation, using information-preserving representations and distributions over possible futures.</p>
+							<p>NFWM learns a visual representation and a predictive model together by maximizing the likelihood of future observations. Its invertible encoder lets an agent plan in latent space and decode alternative futures. Experiments test stochastic prediction, goal-conditioned planning, and policy improvement from imagined trajectories.</p>
 						</div>
 					</div>
 				</article>
