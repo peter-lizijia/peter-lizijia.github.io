@@ -3,12 +3,12 @@
     "id": "nfwm",
     "title": "Normalizing Flows are Capable World Models",
     "authors": "Zijia Li*, Yong-Hyun Park*, Shusheng Yang, Jiatao Gu",
-    "year": 2026,
-    "venue": "arXiv:2611.33872",
-    "venueShort": "arXiv:2611.33872",
-    "type": "Preprint",
+    "year": 2027,
+    "venue": "ICLR 2027",
+    "venueShort": "ICLR 2027",
+    "type": "Conference",
     "featured": true,
-    "note": "Under review. * Equal contribution.",
+    "note": "* Equal contribution.",
     "tags": [
       "world-models",
       "representation-learning"

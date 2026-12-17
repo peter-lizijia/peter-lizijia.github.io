@@ -137,7 +137,7 @@
     systems: "Systems",
     evaluation: "Evaluation",
     imported: "Imported from Google Scholar",
-    preprint: "Preprints"
+    conference: "Conference papers"
   };
 
   const normalize = (value) => value.trim().toLowerCase();

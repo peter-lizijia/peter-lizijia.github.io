@@ -15,7 +15,7 @@ Static HTML, CSS, and JavaScript, adapted from [Ruiyu Wang's academic portfolio 
 - `assets/img/institutions/`: transparent institution logos used in research experience and education; see `SOURCES.md` in that directory for provenance.
 - `pdfs/Zijia_Li_CV.pdf`: downloadable CV; `images/cv-pages/cv-1.png`: its rendered preview. Refresh both when replacing the CV. Older PDF URLs in `assets/files/` are retained for existing links.
 
-Life and Blog pages are empty and their navigation links are commented out. Services is reserved in an HTML comment. NFWM links to its arXiv preprint; update the full manuscript's review status only when confirmed.
+Life and Blog pages are empty and their navigation links are commented out. Services is reserved in an HTML comment. NFWM is listed under ICLR 2027 and links to the paper on arXiv.
 
 ## Preview and Build
 
